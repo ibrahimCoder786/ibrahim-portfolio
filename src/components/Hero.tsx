@@ -104,10 +104,6 @@ export default function Hero() {
           >
             <div className="absolute inset-0 rounded-2xl border border-white/[0.06] bg-[#111114]/40 backdrop-blur-[2px]">
               <HeroCanvas />
-              <div className="pointer-events-none absolute inset-x-4 bottom-4 flex items-center justify-between border-t border-white/[0.07] pt-3 font-mono-tech text-[10px] uppercase tracking-[0.14em] text-zinc-500">
-                <span>SYS.MODEL // THREE.JS</span>
-                <span>DJANGO · NEXT.JS · POSTGRES</span>
-              </div>
             </div>
           </motion.div>
         </div>

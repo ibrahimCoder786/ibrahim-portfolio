@@ -57,7 +57,7 @@ export default function ResumeSection() {
               </span>
             </div>
             <span className="font-mono-tech text-[11px] text-zinc-500">
-              A4 &middot; 1 Page Vector PDF Ready
+              Karachi, Pakistan &middot; PDF
             </span>
           </div>
 
